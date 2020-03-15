@@ -36,8 +36,11 @@ Sets a list of x and y coords to the specified lighting type. Dependent on what 
 
 **How to use:**  
 `lint.massUpdateLEDs(new List<int>() { 0, 1 }, new List<int>() { 0, 1 }, 127); //Sets the LED at positions X=0;Y=0, X=1;Y=1 to orange.`
+
 `lint.massUpdateLEDs(new List<int>() { 0, 1 }, new List<int>() { 0, 1 }, 127, LightingMode.Flash, 0); //Sets the LED at positions X=0;Y=0, X=1;Y=1 to flash between orange and off.`
+
 `lint.massUpdateLEDs(new List<int>() { 0, 1 }, new List<int>() { 0, 1 }, 127, LightingMode.Pulse); //Sets the LED at positions X=0;Y=0, X=1;Y=1 to pulse.`
+
 `lint.massUpdateLEDs(new List<int>() { 0, 1 }, new List<int>() { 0, 1 }, 127, LightingMode.RGB, 0, 0); //Sets the LED at positions X=0;Y=0, X=1;Y=1 to bright red.`
 
 **Notes**
@@ -60,8 +63,11 @@ As above, but for lighting a rectangular area specifically.
 
 **How to use:**  
 `lint.fillLEDs(2, 2, 5, 5, 50); //Creates a purple rectangle from 2;2 to 5;5`
+
 `lint.fillLEDs(2, 2, 5, 5, 50, LightingMode.Flash, 127); //Creates a flashing orange and purple rectangle from 2;2 to 5;5`
+
 `lint.fillLEDs(2, 2, 5, 5, 50, LightingMode.Pulse); //Creates a pulsing purple rectangle from 2;2 to 5;5`
+
 `lint.fillLEDs(2, 2, 5, 5, 127, LightingMode.RGB, 0, 0); //Creates a bright red rectangle from 2;2 to 5;5`
 ____
 ### setLED
