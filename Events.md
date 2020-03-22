@@ -10,5 +10,5 @@ Simple events which are called when you press a key on the launchpad. KeyPressed
 `  //Code here (EventArgs e contain GetX() and GetY() to get the pressed LED)`   
 `}`   
 
-###OnLaunchpadCCKeyPressed###
-This works the same as above, only with LaunchpadCCKeyEventArgs. It currently does not work with the Launchpad MiniMk3, but should work fine with the regular launchpad. This event is triggered when you press one of the keys on the right-hand side of the launchpad that play an entire row of samples in Ableton.
+### OnLaunchpadCCKeyPressed
+This works the same as above, only with LaunchpadCCKeyEventArgs. I have updated it to support the Launchpad Mini Mk3 and also hooked up the internal event to the library so it actually works on other launchpads anyway. This event is triggered when you press one of the keys on the right-hand side of the launchpad that play an entire row of samples in Ableton, or the top row of keys.
