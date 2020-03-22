@@ -44,7 +44,7 @@ Sets a list of x and y coords to the specified lighting type. Dependent on what 
 `lint.massUpdateLEDs(new List<int>() { 0, 1 }, new List<int>() { 0, 1 }, 127, LightingMode.RGB, 0, 0); //Sets the LED at positions X=0;Y=0, X=1;Y=1 to bright red.`
 
 **Notes**
-The 3 modes light the LEDs in different ways. Set is a solid colour, Flash switches between two colours at the midi clock speed (default 120bpm. Function to change this coming soon), Pulse pulses the set colour along a set of brightnesses, and RGB allows full value control of the 3 RGB leds within one pad. The acceptable values for RGB are between 0 and 127, inclusive.
+The 3 modes light the LEDs in different ways. Set is a solid colour, Flash switches between two colours at the midi clock speed (default 120bpm. Use the SetClock method to change the BPM), Pulse pulses the set colour along a set of brightnesses, and RGB allows full value control of the 3 RGB leds within one pad. The acceptable values for RGB are between 0 and 127, inclusive.
 ____
 ### massUpdateLEDsRectangle
 As above, but for lighting a rectangular area specifically.
@@ -131,3 +131,11 @@ Returns the note on the piano which is equilavent to the LED you input.
 
 **How to use:**  
 `int[] myLED = lint.midiNoteToLed(Midi.Pitch.A5); //Returns the equilavent led coordinates for the tone A5`
+___
+### setClock
+Sets the Launchpad's internal clock to beat at the BPM you specify.
+**Parameters:**
+ bpm: Desired BPM. Launchpads support between 40 and 240 BPM.
+
+**How to use:**
+`lint.setClock(160); //sets launchpad lighting clcok to sync to 160 BPM
